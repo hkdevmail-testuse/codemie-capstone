@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "generatedAt": "2026-07-24T10:43:30.787Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 59455,
+      "turns": 5,
+      "files": 6,
+      "netLines": 0,
+      "toolCallsTotal": 11,
+      "toolSuccessRate": 100,
+      "totalCostUSD": 0.6341376,
+      "cacheReadCostUSD": 0.0368106,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "periodStart": "2026-07-24T09:16:26.528Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "a6692a1e-812f-4cf2-9edf-7d24ba9f81b5",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "Analyze this project",
+      "project": "C:\\Users\\HariKrishnaVankamami\\Documents\\New_project\\personal-expense-tracker-main",
+      "branch": "HEAD",
+      "startTime": 1784884586528,
+      "durationMs": 59455,
+      "turns": 5,
+      "fileOps": 6,
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "linesModified": 0,
+      "netLines": 0,
+      "filesChanged": 0,
+      "filesWritten": 0,
+      "filesEdited": 0,
+      "toolCallsTotal": 11,
+      "toolCallsSuccess": 11,
+      "toolCallsFailure": 0,
+      "models": [
+        "claude-sonnet-4-5-20250929"
+      ],
+      "languages": [
+        "markdown",
+        "python",
+        "javascript"
+      ],
+      "tools": [
+        {
+          "toolName": "Read",
+          "totalCalls": 6,
+          "successCount": 6,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Bash",
+          "totalCalls": 4,
+          "successCount": 4,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Glob",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        }
+      ],
+      "tokens": {
+        "input": 453,
+        "output": 2066,
+        "cacheRead": 122702,
+        "cacheCreation": 94163,
+        "cacheCreation1h": 94163,
+        "total": 219384
+      },
+      "costUSD": 0.6341376,
+      "cacheReadCostUSD": 0.0368106,
+      "perModelCost": [
+        {
+          "model": "claude-sonnet-4-5-20250929",
+          "tokens": {
+            "input": 453,
+            "output": 2066,
+            "cacheRead": 122702,
+            "cacheCreation": 94163,
+            "cacheCreation1h": 94163,
+            "total": 219384
+          },
+          "costUSD": 0.6341376,
+          "unpriced": false
+        }
+      ],
+      "costSeries": [
+        {
+          "t": 1784884608723,
+          "cost": 0.236889,
+          "tokens": 38945
+        },
+        {
+          "t": 1784884614105,
+          "cost": 0.2696499,
+          "tokens": 78456
+        },
+        {
+          "t": 1784884618474,
+          "cost": 0.30285,
+          "tokens": 120563
+        },
+        {
+          "t": 1784884623882,
+          "cost": 0.592263,
+          "tokens": 168574
+        },
+        {
+          "t": 1784884645983,
+          "cost": 0.6341376,
+          "tokens": 219384
+        }
+      ],
+      "skillInvocations": [],
+      "agentInvocations": [],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}
