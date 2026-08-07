@@ -1,11 +1,11 @@
-.PHONY: help venv install lint test package clean
+.PHONY: help venv install test build package run clean
 
 PYTHON ?= python
 PIP ?= $(PYTHON) -m pip
 VENV_DIR ?= .venv
 
 help:
-	@echo "Targets: venv install lint test package clean"
+	@echo "Targets: venv install test build package run clean"
 
 venv:
 	$(PYTHON) -m venv $(VENV_DIR)
@@ -14,15 +14,16 @@ install:
 	$(PIP) install --upgrade pip
 	$(PIP) install -r src/requirements.txt
 
-lint:
-	$(PIP) install ruff
-	ruff check src
-
 test:
 	@echo "No tests configured"
 
-package:
+build:
 	$(PYTHON) scripts/build.py
+
+package: build
+
+run:
+	$(PYTHON) src/main.py
 
 clean:
 	rmdir /s /q dist 2>nul || exit 0
